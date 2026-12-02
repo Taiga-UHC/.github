@@ -25,7 +25,7 @@ Ici, c'est l'organisation GitHub de **TaigaUHC** : le serveur est en plein déve
 
 <div align="center">
 
-<img src="assets/logo.svg" alt="" width="40">
+<img src="assets/logo.svg" alt="" width="48">
 
 <sub>TaigaUHC n'est pas affilié à Mojang Studios ni à Microsoft.</sub>
 
